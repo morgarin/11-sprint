@@ -1,0 +1,6 @@
+1.скачать проект
+2.создать dockerfile и настроить его
+3.создать образ командой: docker build -t my_app:v1 .
+4.проверить, создался ли образ: docker images
+5.запустить контейнер: docker run -d -p 8080:8080 --name app my_app:v1
+6.тут я заметил, что не использовал docker id, исправил таким образом: docker tag my_app:v1 morgarine/my_app:v1
